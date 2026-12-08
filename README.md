@@ -1,2 +1,2 @@
 # Log details
-Log Info
+Log 2 Info
